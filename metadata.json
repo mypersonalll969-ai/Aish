@@ -1,0 +1,6 @@
+{
+  "name": "CreatorKart",
+  "description": "India's premier creator commerce platform for digital products, 1:1 calls, courses, memberships & services with UPI, GST & AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
